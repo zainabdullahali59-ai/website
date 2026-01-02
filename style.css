@@ -1,0 +1,165 @@
+/* Optional: custom styling */
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.4rem;
+    }
+    .nav-link {
+      font-weight: 500;
+    }
+    .btn-get-started {
+      padding: 8px 18px;
+      font-weight: 500;
+    }
+    /* Hero slider height */
+    .hero-slider,
+    .hero-slider .carousel-item {
+      height: 100vh;
+      min-height: 600px;
+    }
+
+    /* Background image */
+    .hero-slider .carousel-item {
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    /* Black overlay */
+    .hero-slider .carousel-item::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      z-index: 1;
+    }
+
+    /* Center content */
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 15px auto;
+    }
+
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 2.2rem;
+      }
+    }
+    .about-section h3 {
+  font-weight: 600;
+}
+
+.about-section p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.nav-tabs .nav-link {
+  font-weight: 500;
+}
+.projects-section img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+
+.project-overlay h5 {
+  font-weight: 600;
+}
+
+.project-overlay span {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Staggered layout */
+.project-up {
+  margin-top: -30px;
+}
+
+.project-down {
+  margin-top: 30px;
+}
+
+/* Tabs style */
+.project-tabs .nav-link {
+  margin: 0 5px;
+  font-weight: 500;
+}
+.contact-section h4,
+.contact-section h5 {
+  font-weight: 600;
+}
+
+.contact-section .form-control {
+  border-radius: 8px;
+}
+
+.contact-section iframe {
+  min-height: 300px;
+}
+.footer-section h4,
+.footer-section h5 {
+  font-weight: 600;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #b5b5b5;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.social-icons a {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-right: 12px;
+  transition: opacity 0.3s;
+}
+
+.social-icons a:hover {
+  opacity: 0.7;
+}
